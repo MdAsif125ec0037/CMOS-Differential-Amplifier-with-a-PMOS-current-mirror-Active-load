@@ -2,19 +2,19 @@
 ## Overview
 This repository focuses on complete  design , analysis and simulation of a CMOS differential amplifier using NMOS differential input pair and PMOS current-mirror active load .The circuit is designed and simulated using LTspice with level 1 model .The project includes transistor-level design ,hand calculations and verification through LTspice simulations.
 ## Features
-.NMOS differential input stage
-.PMOS current-mirror active load
-.NMOS tail current source for biasing
-.DC Operating Point
-.DC Sweep
-.Transient response analysis
-.AC analysis
-.Differential mode gain (Ad) analysis
-.Common mode gain (Acm) analysis
-.Common mode rejection ratio (CMRR) calculation
-.Bandwidth evaluation
-.Complete theoretical analysis
-.LTspice based SPICE simulation
+- NMOS differential input stage
+- PMOS current-mirror active load
+- NMOS tail current source for biasing
+- DC Operating Point
+- DC Sweep
+- Transient response analysis
+- AC analysis
+- Differential mode gain (Ad) analysis
+- Common mode gain (Acm) analysis
+- Common mode rejection ratio (CMRR) calculation
+- Bandwidth evaluation
+- Complete theoretical analysis
+- LTspice based SPICE simulation
 ## Design Specifications
 | Parameter | Value |
 | --- | --- |
