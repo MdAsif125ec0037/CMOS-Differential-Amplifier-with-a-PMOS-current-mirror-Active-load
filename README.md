@@ -35,21 +35,21 @@ This repository focuses on complete  design , analysis and simulation of a CMOS 
 |Output Swing|2.3Vpp|
 # Ansalysis Performed
 ## DC Analysis
-.Operating Point
-.Output Swing
+- Operating Point
+- Output Swing
 ## AC analysis
-.Differential Gain
-.Common Mode Gain
-.Frequency response
-.Bandwidth evaluation
-##Theory Verified
+- Differential Gain
+- Common Mode Gain
+- Frequency response
+- Bandwidth evaluation
+## Theory Verified
 The parameters given below were verified using simulation:
-.Quiescent Branch Current
-.Differential mode Gain
-.Common mode Gain
-.3dB Bandwidth
-.CMRR
-.Output Swing
+- Quiescent Branch Current
+- Differential mode Gain
+- Common mode Gain
+- 3dB Bandwidth
+- CMRR
+- Output Swing
 ## Theoretical validation
 Proper hand calculations were performed before simulation .The simulated results were in good agreement with theoretical results validating design methodology and theoretical analysis.
 | Parameter | Theoretical| Simulation | Error |
